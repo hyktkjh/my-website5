@@ -4,147 +4,153 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="日本大学理工学部応用情報工学科に所属する、みくの自己紹介ページです。">
-  <title>MIKU | PROFILE</title>
+  <title>みく | MY PROFILE</title>
   <style>
     :root {
       --bg: #101014;
-      --panel: #1b1a20;
-      --text: #f7f2f5;
-      --muted: #b8adb6;
-      --pink: #ff4f98;
-      --pink-soft: #ffacd0;
-      --line: #39313b;
+      --paper: #1b1a20;
+      --ink: #f8f3f6;
+      --muted: #b4aab2;
+      --pink: #ff5c9a;
+      --pink-soft: #35212d;
+      --line: #40343e;
     }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
     body {
-      margin: 0;
-      color: var(--text);
-      background:
-        radial-gradient(ellipse at 88% 0%, rgba(255,79,152,.13), transparent 32%),
-        var(--bg);
+      margin: 0; color: var(--ink); background: var(--bg);
       font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN",
-                   "Yu Gothic", Meiryo, sans-serif;
-      line-height: 1.85;
+        "Yu Gothic", Meiryo, sans-serif; line-height: 1.8;
     }
     a { color: inherit; }
-    .wrap { width: min(940px, calc(100% - 40px)); margin: 0 auto; }
+    .page { width: min(960px, calc(100% - 36px)); margin: 0 auto; }
     header {
-      display: flex; justify-content: space-between; align-items: center;
-      gap: 20px; padding: 25px 0;
+      padding: 25px 0; display: flex; justify-content: space-between;
+      align-items: center; gap: 18px;
     }
-    .logo { color: var(--pink-soft); font-size: .82rem; font-weight: 800; letter-spacing: .22em; }
-    nav { display: flex; flex-wrap: wrap; gap: 16px; }
-    nav a { color: var(--muted); text-decoration: none; font-size: .8rem; }
+    .brand { font-size: .85rem; font-weight: 800; letter-spacing: .18em; }
+    nav { display: flex; flex-wrap: wrap; gap: 16px; font-size: .82rem; }
+    nav a { color: var(--muted); text-decoration: none; }
     nav a:hover { color: var(--pink); }
     .hero {
-      position: relative; overflow: hidden; margin: 24px 0;
-      padding: clamp(48px, 9vw, 88px) 8%;
-      border: 1px solid #553247; border-radius: 22px;
-      background:
-        radial-gradient(circle at 85% 22%, rgba(255,79,152,.28), transparent 26%),
-        linear-gradient(125deg, #261923, #17151b 68%);
+      margin: 25px 0 24px; padding: 76px 7%; text-align: center;
+      border: 1px solid #60334a; border-radius: 25px; overflow: hidden;
+      background: radial-gradient(circle at 85% 15%, #71314c66, transparent 30%),
+        linear-gradient(135deg, #291c29, #17151b 72%);
     }
-    .hero::after {
-      content: "M"; position: absolute; right: 5%; bottom: -42%;
-      font-size: clamp(190px, 35vw, 360px); line-height: 1;
-      font-weight: 900; color: rgba(255,255,255,.035); pointer-events: none;
+    .eyebrow, .section-label {
+      color: var(--pink); font-size: .72rem; font-weight: 800;
+      letter-spacing: .22em; margin: 0 0 8px;
     }
-    .eyebrow { margin: 0 0 12px; color: var(--pink); font-size: .76rem; font-weight: 800; letter-spacing: .3em; }
     h1 {
-      position: relative; z-index: 1; margin: 0; font-size: clamp(3.3rem, 11vw, 6.3rem);
-      line-height: 1.05; letter-spacing: .13em; text-shadow: 0 0 30px rgba(255,79,152,.2);
+      margin: 0; font-size: clamp(3rem, 9vw, 5.3rem);
+      letter-spacing: .16em; line-height: 1.2;
+      text-shadow: 0 0 28px #ff5c9a33;
     }
-    .hero-sub { position: relative; z-index: 1; margin: 18px 0 0; color: #d4c6cf; letter-spacing: .08em; }
-    .hero-line { width: 58px; height: 3px; margin-top: 27px; background: var(--pink); }
-    main { padding-bottom: 48px; }
+    .hero .sub { margin: 16px 0 0; color: var(--muted); }
+    main { padding-bottom: 45px; }
     section {
-      margin-top: 20px; padding: 30px clamp(20px, 5vw, 38px);
-      background: rgba(27,26,32,.96); border: 1px solid var(--line);
-      border-radius: 18px; box-shadow: 0 14px 34px rgba(0,0,0,.16);
+      margin-top: 22px; padding: 32px;
+      background: var(--paper); border: 1px solid var(--line);
+      border-radius: 20px; box-shadow: 0 12px 35px #0003;
     }
-    .kicker { margin: 0 0 4px; color: var(--pink); font-size: .7rem; font-weight: 800; letter-spacing: .22em; }
-    h2 { margin: 0 0 18px; font-size: 1.38rem; letter-spacing: .06em; }
-    h3 { margin: 25px 0 12px; font-size: 1rem; }
-    .profile { display: grid; grid-template-columns: 130px 1fr; margin: 0; }
-    .profile dt, .profile dd { margin: 0; padding: 11px 0; border-bottom: 1px solid var(--line); }
-    .profile dt { color: var(--muted); font-size: .9rem; }
-    .profile dd { font-weight: 600; }
-    .intro { margin: 0; color: #e6dfe4; }
-    .tags { display: flex; flex-wrap: wrap; gap: 10px; }
+    h2 { margin: 0 0 20px; font-size: 1.4rem; letter-spacing: .04em; }
+    h3 { margin: 25px 0 13px; font-size: 1rem; }
+    .intro { color: #e8dfe5; margin: 0; }
+    .profile-list {
+      display: grid; grid-template-columns: 130px 1fr; margin: 0;
+    }
+    .profile-list dt, .profile-list dd {
+      margin: 0; padding: 11px 0; border-bottom: 1px solid var(--line);
+    }
+    .profile-list dt { color: var(--muted); font-size: .9rem; }
+    .profile-list dd { font-weight: 650; }
+    .tags { display: flex; flex-wrap: wrap; gap: 9px; }
     .tag {
-      display: inline-block; padding: 7px 14px; border-radius: 999px;
-      color: var(--pink-soft); background: #30202b;
-      border: 1px solid #694056; font-size: .9rem;
+      display: inline-block; padding: 6px 14px; border-radius: 999px;
+      background: var(--pink-soft); color: #ffafd0;
+      border: 1px solid #71425a; font-size: .88rem;
     }
-    .links { display: grid; gap: 11px; }
+    .gallery {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 13px;
+    }
+    .photo {
+      margin: 0; overflow: hidden; border: 1px solid var(--line);
+      border-radius: 14px; background: #141217;
+    }
+    .photo img {
+      display: block; width: 100%; height: 250px; object-fit: cover;
+    }
+    .photo figcaption {
+      padding: 9px 11px; color: var(--muted); font-size: .8rem;
+    }
+    .links { display: grid; grid-template-columns: repeat(2, 1fr); gap: 11px; }
     .links a {
       display: block; padding: 14px 16px; border: 1px solid var(--line);
-      border-radius: 12px; text-decoration: none; background: #19181d;
-      overflow-wrap: anywhere; transition: border-color .2s, transform .2s;
+      border-radius: 12px; text-decoration: none; transition: .2s;
     }
-    .links a:hover { border-color: var(--pink); transform: translateY(-2px); }
+    .links a:hover { border-color: var(--pink); background: #281d25; }
     .links small { display: block; color: var(--muted); margin-top: 3px; }
-    footer { padding: 8px 0 32px; color: var(--muted); text-align: center; font-size: .78rem; }
-    @media (max-width: 620px) {
-      .wrap { width: calc(100% - 28px); }
-      header { align-items: flex-start; flex-direction: column; gap: 12px; }
-      nav { gap: 11px 14px; }
-      .hero { margin-top: 14px; border-radius: 17px; }
-      section { padding: 25px 20px; border-radius: 15px; }
-      .profile { grid-template-columns: 1fr; }
-      .profile dt { padding: 9px 0 0; border: 0; }
-      .profile dd { padding: 1px 0 10px; }
+    footer { padding: 8px 0 32px; color: var(--muted); text-align: center; font-size: .8rem; }
+    @media (max-width: 650px) {
+      .page { width: min(100% - 26px, 520px); }
+      header { align-items: flex-start; flex-direction: column; }
+      nav { gap: 11px; }
+      .hero { margin-top: 12px; padding: 56px 18px; }
+      section { padding: 24px 19px; }
+      .profile-list { grid-template-columns: 1fr; }
+      .profile-list dt { padding: 10px 0 0; border: 0; }
+      .profile-list dd { padding: 1px 0 10px; }
+      .gallery { grid-template-columns: repeat(2, 1fr); gap: 9px; }
+      .photo img { height: 190px; }
+      .links { grid-template-columns: 1fr; }
     }
   </style>
 </head>
 <body>
-  <div class="wrap">
+  <div class="page">
     <header>
-      <div class="logo">MIKU / PROFILE</div>
+      <div class="brand">MY PROFILE</div>
       <nav aria-label="ページ内メニュー">
-        <a href="#about">PROFILE</a>
-        <a href="#story">ABOUT</a>
-        <a href="#study">STUDY</a>
-        <a href="#favorite">FAVORITES</a>
-        <a href="#future">FUTURE</a>
+        <a href="#about">プロフィール</a>
+        <a href="#study">学び</a>
+        <a href="#favorites">好きなこと</a>
+        <a href="#photos">PHOTO</a>
+        <a href="#links">LINK</a>
       </nav>
     </header>
 
     <div class="hero">
-      <p class="eyebrow">HELLO, NICE TO MEET YOU</p>
-      <h1>MIKU<span style="color:var(--pink)">.</span></h1>
-      <p class="hero-sub">日本大学 理工学部 応用情報工学科</p>
-      <div class="hero-line"></div>
+      <p class="eyebrow">INTRODUCTION</p>
+      <h1>みく</h1>
+      <p class="sub">日本大学 理工学部 応用情報工学科</p>
     </div>
 
     <main>
       <section id="about">
-        <p class="kicker">01 / PROFILE</p>
+        <p class="section-label">01 / ABOUT ME</p>
         <h2>プロフィール</h2>
-        <dl class="profile">
+        <dl class="profile-list">
           <dt>名前</dt><dd>みく</dd>
           <dt>大学</dt><dd>日本大学</dd>
-          <dt>学部</dt><dd>理工学部</dd>
-          <dt>学科</dt><dd>応用情報工学科</dd>
-          <dt>MBTI</dt><dd>ISTP</dd>
+          <dt>学部・学科</dt><dd>理工学部 応用情報工学科</dd>
+          <dt>MBTI</dt><dd>INTP-T</dd>
         </dl>
-      </section>
-
-      <section id="story">
-        <p class="kicker">02 / ABOUT ME</p>
-        <h2>自己紹介</h2>
+        <h3>自己紹介</h3>
         <p class="intro">
-          K-POPと韓国の文化が大好きで、音楽を聴いたり、ダンスをしたり、韓国語を勉強したりすることが趣味です。
-          気になったことはとことん調べたくなるタイプで、好きなことには一気にハマります。
-          MBTIはISTP。マイペースで、興味を持ったことは自分で試したり、納得するまで調べたりするのが好きです。
-          韓国語はまだ勉強中ですが、好きな音楽や韓国の文化をきっかけに、少しずつ表現の幅を広げています。
+          K-POPと韓国の文化が大好きで、音楽を聴いたり、ダンスをしたり、
+          韓国語を勉強したりすることが趣味です。気になったことはとことん調べたくなるタイプで、
+          好きなことには一気にハマります。MBTIはINTP-T。マイペースなところもありますが、
+          新しいことを知ったり、興味のあることを深掘りしたりするのが好きです。
+          韓国人の友人との会話では、勉強中の韓国語と日本語を使いながら、
+          実際に伝える楽しさも感じています。
         </p>
       </section>
 
       <section id="study">
-        <p class="kicker">03 / STUDY</p>
+        <p class="section-label">02 / WHAT I'M LEARNING</p>
         <h2>今、学んでいること</h2>
+        <p>大学では、情報工学を中心に学んでいます。</p>
         <div class="tags">
           <span class="tag">プログラミング</span>
           <span class="tag">C言語</span>
@@ -154,66 +160,81 @@
         </div>
       </section>
 
-      <section id="favorite">
-        <p class="kicker">04 / FAVORITES</p>
+      <section id="favorites">
+        <p class="section-label">03 / MY FAVORITES</p>
         <h2>趣味・好きなこと</h2>
         <div class="tags">
-          <span class="tag">K-POP</span><span class="tag">音楽</span><span class="tag">ダンス</span>
-        </div>
-        <h3>好きなこと</h3>
-        <div class="tags">
-          <span class="tag">韓国語</span><span class="tag">旅行</span><span class="tag">美容</span>
+          <span class="tag">K-POP</span><span class="tag">音楽</span>
+          <span class="tag">ダンス</span><span class="tag">韓国語</span>
+          <span class="tag">旅行</span><span class="tag">美容</span>
         </div>
         <h3>好きなアーティスト</h3>
         <div class="tags">
-          <span class="tag">AND2BLE</span><span class="tag">IVE</span><span class="tag">Hearts2Hearts</span><span class="tag">WHIB</span>
+          <span class="tag">AND2BLE</span><span class="tag">IVE</span>
+          <span class="tag">Hearts2Hearts</span><span class="tag">WHIB</span>
+        </div>
+        <p class="intro" style="margin-top:16px;">特にWHIBのジェハが好きです ♡</p>
+      </section>
+
+      <section id="photos">
+        <p class="section-label">04 / PHOTO DIARY</p>
+        <h2>MY PHOTO LOG</h2>
+        <div class="gallery">
+          <figure class="photo">
+            <img src="photo01.jpeg" alt="自分の写真 1">
+            <figcaption>日常の一枚</figcaption>
+          </figure>
+          <figure class="photo">
+            <img src="photo02.jpeg" alt="自分の写真 2">
+            <figcaption>お気に入りの一枚</figcaption>
+          </figure>
+          <figure class="photo">
+            <img src="photo03.jpeg" alt="自分の写真 3">
+            <figcaption>日常の一枚</figcaption>
+          </figure>
+          <figure class="photo">
+            <img src="photo04.jpeg" alt="韓国料理の写真">
+            <figcaption>韓国料理 ♡</figcaption>
+          </figure>
+          <figure class="photo">
+            <img src="photo05.jpeg" alt="WHIBのジェハのスクリーンショット">
+            <figcaption>WHIB / JAEHA ♡</figcaption>
+          </figure>
         </div>
       </section>
 
-      <section id="future">
-        <p class="kicker">05 / FUTURE</p>
+      <section id="challenge">
+        <p class="section-label">05 / NEXT CHAPTER</p>
         <h2>これからやってみたいこと</h2>
         <div class="tags">
-          <span class="tag">Webサイト制作</span>
+          <span class="tag">Webサイト制作に挑戦</span>
           <span class="tag">プログラミングをもっと学ぶ</span>
-          <span class="tag">韓国語の勉強</span>
-          <span class="tag">いろいろな場所へ旅行</span>
+          <span class="tag">韓国語をもっと勉強する</span>
+          <span class="tag">いろいろな場所へ旅行する</span>
         </div>
       </section>
 
       <section id="links">
-        <p class="kicker">06 / LINKS</p>
+        <p class="section-label">06 / RELATED LINKS</p>
         <h2>関連リンク</h2>
         <div class="links">
-          <a href="https://www.nihon-u.ac.jp/academics/undergraduate/f_science_and_technology/"
-             target="_blank" rel="noopener noreferrer">
-            日本大学 理工学部
-            <small>公式サイトを見る ↗</small>
+          <a href="https://www.nihon-u.ac.jp/academics/undergraduate/f_science_and_technology/" target="_blank" rel="noopener noreferrer">
+            日本大学 理工学部 <small>公式サイト ↗</small>
           </a>
-          <a href="https://www.ce.cst.nihon-u.ac.jp/"
-             target="_blank" rel="noopener noreferrer">
-            日本大学 理工学部 応用情報工学科
-            <small>学科公式サイトを見る ↗</small>
+          <a href="https://www.ce.cst.nihon-u.ac.jp/" target="_blank" rel="noopener noreferrer">
+            応用情報工学科 <small>公式サイト ↗</small>
           </a>
-          <a href="https://www.instagram.com/and2ble/"
-             target="_blank" rel="noopener noreferrer">
-            AND2BLE
-            <small>公式 Instagram ↗</small>
+          <a href="https://www.instagram.com/and2ble/" target="_blank" rel="noopener noreferrer">
+            AND2BLE <small>公式Instagram ↗</small>
           </a>
-          <a href="https://ive-official.jp/"
-             target="_blank" rel="noopener noreferrer">
-            IVE
-            <small>日本公式サイト ↗</small>
+          <a href="https://ive-official.jp/" target="_blank" rel="noopener noreferrer">
+            IVE <small>日本公式サイト ↗</small>
           </a>
-          <a href="https://www.instagram.com/hearts2hearts/"
-             target="_blank" rel="noopener noreferrer">
-            Hearts2Hearts
-            <small>公式 Instagram ↗</small>
+          <a href="https://www.instagram.com/hearts2hearts/" target="_blank" rel="noopener noreferrer">
+            Hearts2Hearts <small>公式Instagram ↗</small>
           </a>
-          <a href="https://www.instagram.com/whib_official/"
-             target="_blank" rel="noopener noreferrer">
-            WHIB
-            <small>公式 Instagram ↗</small>
+          <a href="https://www.instagram.com/whib_official/" target="_blank" rel="noopener noreferrer">
+            WHIB <small>公式Instagram ↗</small>
           </a>
         </div>
       </section>
